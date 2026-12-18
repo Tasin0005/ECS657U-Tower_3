@@ -79,7 +79,7 @@ public class SettingsMenu : MonoBehaviour
             || (SkillTreeUI.Instance != null && SkillTreeUI.Instance.IsOpen);
 
         if (!stayPaused)
-            Time.timeScale = 1f;
+            GameSpeedToggle.RestoreSpeed();
     }
 
     private void OnResetClicked()

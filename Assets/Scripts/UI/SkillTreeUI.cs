@@ -95,7 +95,7 @@ public class SkillTreeUI : MonoBehaviour
             || (SettingsMenu.Instance != null && SettingsMenu.Instance.IsOpen);
 
         if (!stayPaused)
-            Time.timeScale = 1f;
+            GameSpeedToggle.RestoreSpeed();
     }
 
     private void ForceCloseForGameOver()
